@@ -1,9 +1,9 @@
 ### Use case:
-  - Move player[Link-name1](### Move player)
+  - Move player
   - Shot player
   - Move enemie
   - Kill enemie
-  - Kill block [Link-name2](### Kill blocks)
+  - Kill block
 
 ### Move player
 
