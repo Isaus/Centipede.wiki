@@ -37,4 +37,4 @@ If the enemie is touch by a missile , it transforme itself in block.
 The block has three live so you need to touch it three time with missile.
 
 each time it skin change.
-https://github.com/Isaus/Centipede/blob/master/documentation/mushroom%20live.png
+![](https://github.com/Isaus/Centipede/blob/master/documentation/mushroom%20live.png)
