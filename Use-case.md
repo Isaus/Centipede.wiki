@@ -1,5 +1,5 @@
 ### Use case:
-  - Move player  [[### Move player|internal-ref]] 
+  - Move player  [[Move player|### Move player]] 
   - Shot player
   - Move enemie
   - Kill enemie
